@@ -1,0 +1,2 @@
+# amaliy-ish
+Hisoblash qiladigan
